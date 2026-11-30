@@ -11,6 +11,9 @@ permissions:
 
 jobs:
   build:
+    # Skip runs started by the bot's own PDF commit, or each rebuild
+    # pushes a new (byte-different) PDF and triggers the next one.
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
 
     steps:
