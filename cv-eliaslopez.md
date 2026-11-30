@@ -140,8 +140,7 @@ Focus: Cloud infrastructure design, virtualization, resource optimization
 ## Additional Information
 
 **Work Authorization:** Irish Citizen
-**Location:** Dublin, Ireland | Open to remote opportunities within EU/UK
-**Availability:** 1 month notice period
+**Location:** Dublin, Ireland
 
 ---
 
